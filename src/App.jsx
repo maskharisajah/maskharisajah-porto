@@ -21,10 +21,6 @@ function App() {
           <Hero />
         </SectionContainer>
 
-        {/* <SectionContainer id="about-section" className="about mt-32 py-10">
-        <CardAbout />
-      </SectionContainer> */}
-
         <SectionContainer id='tools-section' className='tools mt-32'>
           <ToolBox>
             {listTools.map((tool) => (

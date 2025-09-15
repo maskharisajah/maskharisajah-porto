@@ -8,18 +8,12 @@ function Footer() {
         <a href='#about-section'>Tentang</a>
       </div>
       <div className='flex gap-3'>
-        <a href='#'>
+        <a target='_blank' href='https://github.com/maskharisajah'>
           <i className='ri-github-fill ri-2x'></i>
         </a>
-        <a href='#'>
+        <a target='_blank' href='https://www.instagram.com/maskharis.wae/'>
           <i className='ri-instagram-fill ri-2x'></i>
         </a>
-        {/* <a href="#">
-                <i className="ri-reddit-fill ri-2x"></i>
-            </a>
-            <a href="#">
-                <i className="ri-youtube-fill ri-2x"></i>
-            </a> */}
       </div>
     </div>
   );
